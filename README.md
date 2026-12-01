@@ -1,8 +1,6 @@
 # System Design
 
-Hey, welcome to the course. I hope this course provides a great learning experience.
-
-_Please leave a ⭐ as motivation if this was helpful!_
+> **Source and attribution:** This repository shares learning material from [Karan Pratap Singh's System Design course](https://github.com/karanpratapsingh/system-design). For the original course and updates, please visit the source. The educational material below is preserved for reference.
 
 # Table of contents
 
@@ -5680,19 +5678,9 @@ I hope this course was a great learning experience. I would love to hear feedbac
 
 Wishing you all the best for further learning!
 
-## Sponsor
+## License and attribution
 
-If you find this helpful, consider supporting me:
-
-
-## License
-- This project is licensed under the [MIT License](LICENSE).
-
-## Contact
-
-**Find me everywhere →** [link.minianon.in/tusharbhardwaj](https://link.minianon.in/tusharbhardwaj)
-
-If my work helps you, you can support it on [GitHub Sponsors](https://github.com/sponsors/minianon) · [Buy me a chai](https://buymeachai.ezee.li/minianon).
+See the repository's [Creative Commons Attribution–NonCommercial–NoDerivatives 4.0 International license](LICENSE). All course material and diagrams are credited to their original author. This repository is a free learning reference and is not presented as an original Mini Anon course.
 
 # References
 
